@@ -461,3 +461,37 @@
 		display: inline-block;
 	}
 }
+
+/* photo next to each post in the list on the front page */
+.archive__item--photo {
+  margin-bottom: 2.5em;
+
+  @include breakpoint($small) {
+    min-height: 170px;
+    padding-left: 250px;
+  }
+
+  .archive__item-title {
+    margin-top: 0;
+  }
+}
+
+.archive__item-photo {
+  margin-bottom: 0.75em;
+
+  img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: $border-radius;
+  }
+
+  @include breakpoint($small) {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 226px;
+    margin-bottom: 0;
+  }
+}
