@@ -4,6 +4,9 @@ title: Alaska keeps calling
 layout: single
 author_profile: true
 published: true
+excerpt: "Two years on, we pack bikes, boats and boxes of food to finish what we started."
+header:
+  teaser: /assets/images/teasers/alaska-keeps-calling.jpg
 ---
 
 <p style="background-color: #e0f5f5;margin-inline-start: 10px;padding:  10px;"><strong><em>NOTE:</em></strong>  We are finally updating our blog about our trip back to Alaska in 2023. We plan to release a post every week for the next few weeks, and we will be announcing each post on Salomé’s <a href="https://www.instagram.com/salome.staehli/">instagram account</a>.

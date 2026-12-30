@@ -1,6 +1,8 @@
 ---
 title:  "We are going to Alaska!"
-
+excerpt: "We announce the big plan: six months under our own power, from Ketchikan all the way to the Arctic."
+header:
+  teaser: /assets/images/teasers/we-are-going-to-alaska.jpg
 ---
 We are going to Alaska for a 6-month, human-powered adventure that will take us from the Southernmost corner of Alaska all the way north to the Arctic. Besides walking, we will carry a packraft, a small inflatable kayak, to paddle through the Inside Passage, cross large bodies of water and float down rivers throughout Alaska. We will start in Ketchikan, the Southernmost corner of Alaska, and end in Kotzebue, in the Chukchi Sea. On the way, we plan to walk the whole length of the Lost Coast, traverse the St Elias, Wrangell, Alaska and Brooks ranges, and touch briefly the Arctic. For the most part, we will not be following roads or established trails, and route finding and bushwacking will become our biggest challenges.
 

@@ -1,6 +1,9 @@
 ---
 title: Connecting the dots at Icy Bay
 published: true
+excerpt: "Under Mount St. Elias and the northern lights, we reach Icy Bay again and close the loop."
+header:
+  teaser: /assets/images/teasers/connecting-the-dots.jpg
 ---
 
 We made it to Icy Bay! We got to the same lodge where we took shelter when we decided to pause the trip last May. Thus, we closed the loop from Ketchikan to Healy, from Alaska’s southernmost city to the border of Denali National Park. We are so glad we continued our trip in Alaska, as we really enjoyed this second part of our adventure. We were able to thoroughly enjoy the traveling in the coast this time, partially thanks to better weather compared to this spring.

@@ -1,5 +1,8 @@
 ---
 title:  "Beautiful Alaska Range"
+excerpt: "We cross the Alaska Range on foot from Healy, over glaciers and braided rivers beneath Mount Hayes."
+header:
+  teaser: /assets/images/teasers/alaska-range.jpg
 ---
 
 

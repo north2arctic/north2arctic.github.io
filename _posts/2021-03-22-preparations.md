@@ -1,7 +1,9 @@
 ---
 title:  "Preparations"
 comments_form: false
-
+excerpt: "Routes, food boxes, gear tests and paddling lessons take over our lives before we leave Seattle."
+header:
+  teaser: /assets/images/teasers/preparations.jpg
 ---
 We have been asked by many friends and family members, what are you doing at the moment? What goes into preparing such a trip?
 

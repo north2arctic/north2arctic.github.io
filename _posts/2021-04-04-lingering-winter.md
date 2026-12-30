@@ -8,7 +8,9 @@ title:  "Lingering Winter"
 #     Our route for this post, we walked on the road a whole day until it ended (gray), and then mostly paddled to Yes Bay (blue).
 #   </figcaption>
 # </figure> -->
-
+excerpt: "Snow, storms and a bay that freezes overnight turn us around halfway through our very first section."
+header:
+  teaser: /assets/images/teasers/lingering-winter.jpg
 ---
 
 Last Monday we left from Ketchikan towards Wrangell, our very first section. Things went well, but we decided to turn around about half way at Yes Bay. Winter is lingering in Southeast Alaska and our planned route overland crossing the Cleveland Peninsula was too ambitious. Here’s how it played out.

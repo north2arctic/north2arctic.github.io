@@ -1,5 +1,8 @@
 ---
 title:  "Mighty Copper River"
+excerpt: "We face the river we feared most and float past calving glaciers and icebergs towards the sea."
+header:
+  teaser: /assets/images/teasers/mighty-copper-river.jpg
 ---
 
 

@@ -7,7 +7,9 @@ title:  "Little Bering Sea"
 #     Our route for this post, we left Petersburg and made it to the tiny lighthouse.
 #   </figcaption>
 # </figure> -->
-
+excerpt: "Headwinds pin us down on Frederick Sound until a calm day lets us cross to the Five Finger Lighthouse."
+header:
+  teaser: /assets/images/teasers/little-bering-sea.jpg
 ---
 
 

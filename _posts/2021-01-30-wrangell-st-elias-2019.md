@@ -1,6 +1,8 @@
 ---
 title:  "Wrangell St. Elias National Park"
-
+excerpt: "Two trailless weeks across the Wrangell St. Elias, from Tebay Lakes to Iceberg Lake, leave us wanting much more of Alaska."
+header:
+  teaser: /assets/images/teasers/wrangell-st-elias-2019.jpg
 ---
 This trip won't be our first foray into Alaska. In 2019, we did a 2-week long traverse in the St. Elias range in the Wrangell St. Elias National Park. 
 [This](

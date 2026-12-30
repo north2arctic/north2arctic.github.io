@@ -1,5 +1,8 @@
 ---
 title:  "Rounding the Malaspina Glacier"
+excerpt: "We walk around a glacier so big that a forest grows on top of it, and finally get some sun."
+header:
+  teaser: /assets/images/teasers/rounding-malaspina-glacier.jpg
 ---
 
 We stayed in Yakutat for 5 days, waiting for better conditions to start the next section. We first stayed at the Yakutat Lodge, a fishing lodge by the airport, where the dress code is waders and one can roll from bed to the Alaska Airlines terminal in less than 30 steps. Its restaurant and bar also serves as the airport lounge. Fortunately, it’s not a busy airport so we slept very well. In fact there were more fishing boats parked there than planes. The day before we had to go around the massive airport, with two full sized runways at a right angle built during World War II. Military presence in the area was still felt, and we saw several military planes and helicopters going up and down the coast. 

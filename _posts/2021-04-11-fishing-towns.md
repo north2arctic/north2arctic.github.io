@@ -7,7 +7,9 @@ title:  "Fishing Towns and Spring in Sight"
 #     Our route for this post, we did a long crossing to Mitkof Island and a long walk on the road to Petersburg.
 #   </figcaption>
 # </figure> -->
-
+excerpt: "We paddle and walk from Wrangell to Petersburg, where a blizzard keeps us in town long enough to get vaccinated."
+header:
+  teaser: /assets/images/teasers/fishing-towns.jpg
 ---
 
 We booked tickets on the ferry to skip ahead to Wrangell. It was the same sailing we were supposed to catch in late March from Bellingham that was delayed by a week. It was good to hear the stories of others who waited, like Diana and Laughlin, who were moving to Alaska with their car and U-Haul and had to ride on the ferry. Given how late winter is staying here, perhaps we should have waited too!

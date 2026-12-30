@@ -1,6 +1,9 @@
 ---
 title:  "Getting to the Outer Coast"
 comments_form: false
+excerpt: "With 17 days of food on our backs, we fight snow, cliffs and talus to reach the open ocean."
+header:
+  teaser: /assets/images/teasers/getting-to-the-outer-coast.jpg
 ---
 
 We made it to Yakutat! It was a long 15 day stretch from Gustavus without resupplies, where we saw many more bears than people! Indeed, it was so long, there will be a second part to this post.

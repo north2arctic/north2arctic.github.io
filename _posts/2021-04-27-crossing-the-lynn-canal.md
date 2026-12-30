@@ -1,5 +1,8 @@
 ---
 title:  "Crossing the Lynn Canal"
+excerpt: "With borrowed bikes and one good day of weather, we rush out of Juneau to cross the Lynn Canal."
+header:
+  teaser: /assets/images/teasers/crossing-the-lynn-canal.jpg
 ---
 
 We left Juneau towards Gustavus on Sunday. Well, it was really on Monday. Let me explain. 

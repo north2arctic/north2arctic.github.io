@@ -1,5 +1,8 @@
 ---
 title:  "Back to the Coast"
+excerpt: "From the Copper River delta we follow foggy beaches and iceberg-choked rivers back towards Icy Bay."
+header:
+  teaser: /assets/images/teasers/back-to-the-coast.jpg
 ---
 
 We really enjoyed staying a week in Cordova back in June, and we were looking forward to going back to resupply for our last section. When we were picking up our resupply package at the post office, the lady giving it to us, realized that we planned to walk to where we were staying with the very heavy box, and asked another woman who just had picked her packages to give us a ride. Funnily enough, we recognized her. We had met Lauren 10 days on the McCarthy road, when she stopped and asked if we were OK. She was curious to hear about our last section down the Copper River, and was more than happy to give us a ride. When we got to where we stayed, we ended up talking for an hour about our trip, gear, Alaska adventures and life. She invited us for dinner the next night, and when she realized that Steve, the pilot who is helping us in our trip, we invited him too. We had a wonderful evening in her beautiful and cozy cabin. 

@@ -4,6 +4,9 @@ title: Here we go again
 layout: single
 author_profile: true
 published: true
+excerpt: "We ride north from Denali to Fairbanks, until a promising shortcut turns into a mosquito swamp."
+header:
+  teaser: /assets/images/teasers/here-we-go-again.jpg
 ---
 
 We land in Fairbanks and pick up our two bike boxes, one 50lb food box, one duffel bag with more food and a backpack with gear. In the spacious halls of the Airport, we put the bikes back together. Getting to the hotel is already an ordeal. Salomé takes a taxi with the boxes, bag, two backpacks, while Ricardo manages to bike to the hotel while balancing Salomé’s bike with one hand. We still have a lot to do. We need to bring the food box to the airline that will ship it to Anaktuvuk Pass, organize our food for the other sections, and we need to buy bear sprays (one each) and a flare gun (extra bear safety!). Finally, we want to meet the friendly bike shop owner that agreed to receive and store our bikes at the end of the biking section.

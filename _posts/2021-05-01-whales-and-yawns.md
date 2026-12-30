@@ -1,5 +1,8 @@
 ---
 title:  "Whales and Yawns while Paddling"
+excerpt: "Humpbacks keep us awake as we paddle through fog and rain to a warm welcome in Gustavus."
+header:
+  teaser: /assets/images/teasers/whales-and-yawns.jpg
 ---
 
 
